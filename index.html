@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – SpendWise</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F5F4EF;
+      color: #111827;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #073F24;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+    .logo span { color: #4ADE80; }
+
+    header p {
+      color: rgba(255,255,255,0.55);
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 16px;
+      border: 1px solid #F1EFE8;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #073F24;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background: #4ADE80;
+      border-radius: 2px;
+    }
+
+    p { font-size: 15px; color: #374151; margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 8px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #374151;
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid #F9F8F4;
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #22C55E;
+      font-weight: 700;
+    }
+
+    .highlight {
+      background: #F0FDE8;
+      border: 1px solid #BBF7D0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #166534;
+      margin-top: 12px;
+    }
+
+    a { color: #16A34A; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .updated {
+      text-align: center;
+      font-size: 13px;
+      color: #9CA3AF;
+      margin-top: 32px;
+    }
+
+    .contact-box {
+      background: #073F24;
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .contact-box p { color: rgba(255,255,255,0.7); margin-bottom: 8px; }
+    .contact-box a {
+      color: #4ADE80;
+      font-weight: 700;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Spend<span>Wise</span> 🐷</div>
+  <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Overview</h2>
+    <p>
+      SpendWise ("we", "our", or "us") is a personal budget tracking app built to help you
+      manage your money. We take your privacy seriously. This policy explains what data we
+      collect, why we collect it, and how we protect it.
+    </p>
+    <div class="highlight">
+      🔒 Your financial data is never sold, rented, or shared with advertisers. Ever.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Data We Collect</h2>
+    <p>We collect only what is necessary to provide the app's features:</p>
+    <ul>
+      <li>Name and email address (when you create an account)</li>
+      <li>Expense records you manually enter (amount, category, date, notes)</li>
+      <li>Monthly budget and currency preference</li>
+      <li>App usage preferences (notification settings, quiet hours)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Data We Do NOT Collect</h2>
+    <ul>
+      <li>We do not access your bank accounts or payment cards</li>
+      <li>We do not read your SMS messages without explicit permission</li>
+      <li>We do not collect location data</li>
+      <li>We do not use advertising trackers or sell data to third parties</li>
+      <li>We do not collect device contacts or photos</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>How We Use Your Data</h2>
+    <ul>
+      <li>To display your expenses, budgets, and reports inside the app</li>
+      <li>To back up your data securely to the cloud (so you don't lose it)</li>
+      <li>To send budget alerts and reminders you configure</li>
+      <li>To restore your data when you switch devices or reinstall</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Data Storage & Security</h2>
+    <p>
+      Your expense data is stored locally on your device using SQLite. If you create an
+      account, your data is also securely backed up to Supabase — a SOC 2 compliant cloud
+      platform — using end-to-end encrypted connections (TLS 1.2+).
+    </p>
+    <p>
+      Row-level security ensures only your account can access your data. No other user or
+      third party can view your financial records.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Third-Party Services</h2>
+    <p>SpendWise uses the following trusted third-party services:</p>
+    <ul>
+      <li><strong>Supabase</strong> — secure cloud database and authentication</li>
+      <li><strong>Google Sign-In</strong> — optional account login via Google OAuth</li>
+      <li><strong>RevenueCat</strong> — handles Pro subscription purchases via Google Play</li>
+      <li><strong>Expo / React Native</strong> — app framework (no data collection)</li>
+    </ul>
+    <p style="margin-top:12px;">Each service has its own privacy policy and is used solely to deliver app functionality.</p>
+  </div>
+
+  <div class="card">
+    <h2>In-App Purchases</h2>
+    <p>
+      SpendWise offers an optional Pro subscription. All purchases are processed securely
+      by Google Play and RevenueCat. We do not store your payment card information.
+      Subscription management and cancellations are handled through your Google Play account.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Data Retention & Deletion</h2>
+    <p>
+      Your data is retained as long as your account is active. You can delete your account
+      and all associated data at any time from the My Account screen inside the app, or by
+      contacting us at the email below.
+    </p>
+    <p>
+      Upon deletion, all your expense records and personal information are permanently
+      removed from our servers within 30 days.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Children's Privacy</h2>
+    <p>
+      SpendWise is not directed at children under 13. We do not knowingly collect personal
+      information from children. If you believe a child has provided us with personal data,
+      please contact us and we will delete it promptly.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the
+      "Last updated" date below. Continued use of SpendWise after changes constitutes
+      acceptance of the updated policy.
+    </p>
+  </div>
+
+  <div class="contact-box">
+    <p>Questions or data deletion requests? Contact us:</p>
+    <a href="mailto:harshitcreativestudio@gmail.com">harshitcreativestudio@gmail.com</a>
+  </div>
+
+  <p class="updated">Last updated: June 2, 2026</p>
+</div>
+
+</body>
+</html>
